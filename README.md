@@ -1,4 +1,4 @@
-# DSA 4060 – Week 2: Recommendation Data and Popularity Baselines
+# Recommendation Data and Popularity Baselines
 
 ## Task
 Clean and explore a movie-ratings interaction dataset, measure its sparsity, and build a simple popularity-based recommender that suggests the top 10 movies.
