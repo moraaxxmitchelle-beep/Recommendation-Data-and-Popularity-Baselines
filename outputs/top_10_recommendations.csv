@@ -1,0 +1,11 @@
+rank,movie_id,movie_title,avg_rating,num_ratings
+1,M021,Market Day,4.5,14
+2,M013,Midnight in Mombasa,4.353,17
+3,M014,Code Breakers,4.214,14
+4,M007,Hidden Lake,4.143,14
+5,M020,Home Again,4.133,15
+6,M019,Future Africa,4.071,14
+7,M005,Mountain Echoes,4.0,26
+8,M006,City of Tomorrow,3.926,27
+9,M004,Coastal Dreams,3.773,22
+10,M012,The Final Goal,3.75,16
